@@ -1,5 +1,6 @@
 # Services
 # China
+publicBicycle info: http://www.publicbike.net/defaulten.aspx
 ## Changshu
 info: http://www.publicbike.net/cn/c/city.aspx?c=Changshu
 api: 
